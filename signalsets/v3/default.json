@@ -755,7 +755,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE0076", "pri": "17", "fcm1": true, "cmd": {"22": "14B4"}, "freq": 30, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "FORMENTOR_FLI_FC00", "path": "Fuel", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "mul": 100, "div": 10000, "sign": true, "unit": "liters" }, "name": "Fuel level"}
+    {"id": "FORMENTOR_FLI_FC00", "path": "Fuel", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "mul": 100, "div": 10000, "sign": true, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "FC00", "rax": "FE0076", "pri": "17", "fcm1": true, "cmd": {"22": "14F9"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
