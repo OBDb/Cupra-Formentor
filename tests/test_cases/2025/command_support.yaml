@@ -492,6 +492,7 @@ unsupported_commands_by_ecu:
   "74F":
   - 74F.7B9.22F41B
   "7E0":
+  - 7E0.0104:LOAD_PCT
   - 7E0.0105:ECT
   - 7E0.0106:SHRTFT1
   - 7E0.010C:RPM
