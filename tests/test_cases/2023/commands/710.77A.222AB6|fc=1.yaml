@@ -25,3 +25,13 @@ test_cases:
   response: |-
     77A100A622AB6024C02
     77A211C003006AAAAAA
+- expected_values:
+    FORMENTOR_RANGE_V2: 740
+  response: |-
+    77A100A622AB602E402
+    77A21D0001420AAAAAA
+- expected_values:
+    FORMENTOR_RANGE_V2: 743
+  response: |-
+    77A100A622AB602E702
+    77A21D0001700AAAAAA

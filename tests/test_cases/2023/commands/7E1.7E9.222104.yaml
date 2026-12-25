@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.222104
 test_cases:
 - expected_values:
-    FORMENTOR_MQB_TCM_ATF_T_VAR_2_DSG_S_TRONIC: -19
-  response: '7E9056221041500'
+    FORMENTOR_MQB_TCM_ATF_T_VAR_2_DSG_S_TRONIC: -21
+  response: '7E9056221041300'
 - expected_values:
     FORMENTOR_MQB_TCM_ATF_T_VAR_2_DSG_S_TRONIC: 24
   response: '7E9056221044000'
