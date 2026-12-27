@@ -16,6 +16,16 @@ test_cases:
     77A100A622AB6023102
     77A2112001F22AAAAAA
 - expected_values:
+    FORMENTOR_RANGE_V2: 564
+  response: |-
+    77A100A622AB6023402
+    77A2130000422AAAAAA
+- expected_values:
+    FORMENTOR_RANGE_V2: 579
+  response: |-
+    77A100A622AB6024302
+    77A213A00091EAAAAAA
+- expected_values:
     FORMENTOR_RANGE_V2: 588
   response: |-
     77A100A622AB6024C02
@@ -25,21 +35,6 @@ test_cases:
   response: |-
     77A100A622AB6026102
     77A214E001320AAAAAA
-- expected_values:
-    FORMENTOR_RANGE_V2: 663
-  response: |-
-    77A100A622AB6029702
-    77A217600211EAAAAAA
-- expected_values:
-    FORMENTOR_RANGE_V2: 673
-  response: |-
-    77A100A622AB602A102
-    77A2180002100AAAAAA
-- expected_values:
-    FORMENTOR_RANGE_V2: 694
-  response: |-
-    77A100A622AB602B602
-    77A21B2000422AAAAAA
 - expected_values:
     FORMENTOR_RANGE_V2: 743
   response: |-
