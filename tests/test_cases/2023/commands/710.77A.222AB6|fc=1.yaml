@@ -1,6 +1,11 @@
 command_id: 710.77A.222AB6|fc=1
 test_cases:
 - expected_values:
+    FORMENTOR_RANGE_V2: 430
+  response: |-
+    77A100A622AB601AE01
+    77A217C003220AAAAAA
+- expected_values:
     FORMENTOR_RANGE_V2: 470
   response: |-
     77A100A622AB601D601
